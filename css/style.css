@@ -1281,6 +1281,7 @@ button {
 
 .pager__count {
   display: inline-block;
+  text-align: left;
 }
 
 .page-view__body {
