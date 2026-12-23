@@ -2,7 +2,7 @@
   Project: Learner Lens
   Description: App state, upload flow, page preview, popups, and wiring between the reader, checks, and views
   Author: Dominique Thomas (github.com/dominique-thomas)
-  License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+  Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
 */
 
 import { readCourse, loadPages, clearBlobUrls, CourseError } from "./reader.js";
