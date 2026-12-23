@@ -594,9 +594,9 @@ function renderAbout() {
         <p>Learner Lens is a browser-based tool designed to help course developers review and refine their online learning experiences. It reviews HTML courses and SCORM packages in two areas: learning design and technical details. Learning design notes are based on Richard Mayer's research on multimedia learning, and technical notes follow common accessibility and captioning guidelines such as WCAG.</p>
         <p>For SCORM packages, Learner Lens checks the manifest only. Full SCORM conformance and how a course runs in an LMS are outside its scope.</p>
         <p>Recommendations are intended to support design decisions, not replace them. Every course has its own audience, context, and learning goals, and those considerations remain central to the design process.</p>
-        <p>Learner Lens runs entirely in your browser. Course content is never uploaded to a server, saved after you close the page, or reviewed by AI.</p>
-        <p>This project is provided as-is for educational and demonstration purposes.</p>
+        <p>Learner Lens runs entirely in your browser. Course content is never uploaded to a server, saved after you close the page, or reviewed by AI. This project is provided as-is for educational and demonstration purposes.</p>
         <p>Designed and developed by <a href="https://www.linkedin.com/in/dominique-thomas-ab56b433/" target="_blank" rel="noopener">Dominique Thomas</a>.</p>
+        <p>AI tools were used as an aid during development, providing coding suggestions, troubleshooting guidance, and workflow assistance.</p>
       </div>`;
 }
 
