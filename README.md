@@ -26,7 +26,7 @@ Learner Lens can help course developers spot possible learning challenges, acces
 Created by Dominique Thomas
 [github.com/dominique-thomas](https://github.com/dominique-thomas)
 
-## License
+## Usage
 
 Copyright (c) 2026 dominique-thomas
 
